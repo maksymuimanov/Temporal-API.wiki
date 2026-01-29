@@ -46,21 +46,17 @@ Use the sidebar to navigate:
 ### Guides
 
 * Installation
-
 * Quick Start
-* API conventions
-
 
 ### API Reference
 
 * Registries
 * Datagen
+* Object Pools
 
 ### Examples
 
-* Sample mod implementations
-* Template projects
-* Useful patterns
+* Example Mod
 
 ---
 
