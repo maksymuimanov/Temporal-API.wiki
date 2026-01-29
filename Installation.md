@@ -19,11 +19,11 @@ Temporal API supports multiple loaders depending on the Minecraft version:
 
 ---
 
-## 📦 Using Gradle (Recommended)
+## Using Gradle (Recommended)
 
 Temporal API is distributed via **Curse Maven**, which mirrors CurseForge artifacts.
 
-### 1️⃣ Add Curse Maven Repository
+### Add Curse Maven Repository
 
 Add this repository to your `build.gradle`:
 
@@ -48,8 +48,7 @@ dependencies {
 * `970291` is the CurseForge project ID for Temporal API
 * `<file-id>` **must match the exact file ID** from the CurseForge files page
 
-📌 **Important**:
-The file ID is part of the download URL on CurseForge.
+> **Important**: The file ID is part of the download URL on CurseForge.
 
 Example:
 
