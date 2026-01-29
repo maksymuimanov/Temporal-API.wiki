@@ -33,7 +33,7 @@ Temporal API supports these Minecraft versions:
 | Minecraft Version | Loader      | Latest API Version |
 |------------------|-------------|--------------------|
 | `1.21.4`           | `NeoForge`    | `1.8.4`              |
-| `1.21.1`           | `NeoForge`    | `1.9.0` (the newest version)              |
+| `1.21.1`           | `NeoForge`    | `1.9.0` (recommended)              |
 | `1.20.1`           | `Forge`       | `1.6.7`              |
 
 
