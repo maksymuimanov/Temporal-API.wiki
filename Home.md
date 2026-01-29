@@ -23,7 +23,6 @@ It provides foundational systems such as:
 
 All of these aim to **reduce repetitive code and complexity** for mod developers.
 
-
 ---
 
 ## Latest Releases
@@ -36,27 +35,6 @@ Temporal API supports these Minecraft versions:
 | `1.21.1`           | `NeoForge`    | `1.9.0` (recommended)              |
 | `1.20.1`           | `Forge`       | `1.6.7`              |
 
-
----
-
-## What’s in This Wiki
-
-Use the sidebar to navigate:
-
-### Guides
-
-* Installation
-* Quick Start
-
-### API Reference
-
-* Registries
-* Datagen
-* Object Pools
-
-### Examples
-
-* Example Mod
 
 ---
 
