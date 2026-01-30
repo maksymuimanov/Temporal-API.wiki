@@ -21,7 +21,7 @@
 <details>
 <summary>🛠 Data Generation</summary>
 
-- ⚙️ [Advancement](Advancement%20Data%Generation)
+- ⚙️ [Advancement](Advancement-Data-Generation)
 
 </details>
 
