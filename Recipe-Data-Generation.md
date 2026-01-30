@@ -308,9 +308,7 @@ public class ExampleItemSmeltingRecipe implements SmeltingRecipeDescription {
 }
 ```
 
-## When to use / When not to use
-
-### When to use
+## When to use
 
 - **Standard recipe patterns** - Use for conventional crafting, smelting, and smithing recipes
 - **Type-safe development** - Prefer when compile-time validation is important
