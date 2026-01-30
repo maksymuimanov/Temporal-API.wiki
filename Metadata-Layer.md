@@ -31,25 +31,6 @@ Only **metadata interpretation** happens.
 
 ---
 
-## High-Level Execution Flow
-
-```text
-Classes
-  ↓
-AnnotationDirectors
-  ↓
-ProcessorPool
-  ↓
-AnnotationStrategies
-```
-
-This design cleanly separates:
-* *Discovery*
-* *Decision*
-* *Execution*
-
----
-
 ## MetadataLayer
 
 ### Definition
@@ -103,8 +84,8 @@ processorPool.processAll();
 ---
 
 ### Why two director passes?
-* **Default directors** → framework-provided behavior
-* **Dynamic directors** → user extensions, plugins, integrations
+* **Default directors** - framework-provided behavior
+* **Dynamic directors** - user extensions, plugins, integrations
 
 This allows **third-party metadata processing** without modifying core layers.
 
@@ -276,29 +257,6 @@ Allows:
 * Replacing execution logic
 * Changing processing model
 * Integrating external systems
-
----
-
-## What This Layer Is NOT
-
-The Metadata Layer does **not**:
-* Register blocks, items, or entities
-* Touch registries or event buses
-* Instantiate gameplay objects
-* Execute game logic
-
-It only **interprets annotations and prepares execution**.
-
----
-
-## Mental Model (Real World)
-
-Think of the Metadata Layer as a **compiler front-end**:
-* Annotations as syntax
-* Strategies as semantic rules
-* Processors as an execution plan
-
-Actual execution happens later, but **decisions are locked here**.
 
 ---
 
