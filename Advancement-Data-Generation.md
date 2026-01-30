@@ -1,4 +1,4 @@
-# Advancement data generation
+# Advancement Data Generation
 
 The `@GenerateAdvancement` annotation enables automated advancement data generation during the `gradle runData` phase. This annotation eliminates the need for manual JSON file creation by allowing developers to define advancement logic through Java classes that implement the `AdvancementDescription` interface.
 
