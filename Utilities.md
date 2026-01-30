@@ -109,9 +109,7 @@ WorldGenerationUtils.registerFeature(
 );
 ```
 
-## When to use / When not to use
-
-### When to use
+## When to use
 
 - **Resource location parsing** - Always use ResourceUtils instead of manual string splitting
 - **Registry access** - Prefer RegistryUtils for type-safe registry operations
