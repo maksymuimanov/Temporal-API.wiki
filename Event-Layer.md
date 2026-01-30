@@ -25,30 +25,10 @@ The Event Layer:
 - Collects all registered `EventHandler` instances
 - Executes their `handle()` method
 - Allows handlers to subscribe to NeoForge and mod event buses
-- Finalizes event wiring before gameplay begins
-
-It does **not**:
-- Fire events
-- Implement event logic itself
-- Manage event lifecycles
-
-Its role is **activation**, not definition.
 
 ---
 
 ## EventLayer
-
-### Definition
-
-```java
-public class EventLayer implements EngineLayer
-processAllTasks()
-@Override
-public void processAllTasks()
-Behavior
-HandlerPool handlerPool = SimpleHandlerPool.getInstance();
-handlerPool.forEach(eventHandler -> eventHandler.handle());
-```
 
 ### Step-by-step:
 * Obtain the global HandlerPool
@@ -111,9 +91,6 @@ This implies:
 * Handlers are discovered and registered earlier
 * Likely during Initialization or Metadata processing
 * Event Layer only executes, never discovers
-
-## Mental Model
-The Event Layer is the main director and controller of Events logic.
 
 ## Summary
 The Event Layer:
