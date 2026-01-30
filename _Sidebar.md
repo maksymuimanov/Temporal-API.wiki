@@ -22,6 +22,7 @@
 <summary>🛠 Data Generation</summary>
 
 - ⚙️ [Advancement](Advancement-Data-Generation)
+- ⚙️ [Damage Type](Damage-Type-Data-Generation)
 
 </details>
 
