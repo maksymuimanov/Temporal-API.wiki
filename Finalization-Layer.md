@@ -129,18 +129,6 @@ new FinalizationLayerBuilder(engineBuilder)
 
 ---
 
-## Mental Model
-
-The Finalization Layer is **the “shutdown” button**:
-
-* Runs after everything else
-* Cleans object pools and temporary resources
-* Leaves the engine and mod context in a clean state
-
-Think of it like clearing all temporary files and cached memory after an application finishes.
-
----
-
 ## Summary
 
 The Finalization Layer:
