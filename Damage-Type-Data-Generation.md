@@ -211,8 +211,6 @@ public final class ModDamageTypes {
 
 ## When to use
 
-### When to use
-
 - **Custom damage sources** - Use for mod-specific damage types (poison, magic, environmental)
 - **Standardized damage** - Use when following Minecraft's damage type conventions
 - **Localization integration** - Use when working with the framework's translation system
