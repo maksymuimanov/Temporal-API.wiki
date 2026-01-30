@@ -118,16 +118,6 @@ public final class ExampleBlockFactory extends BlockFactory
 
 ---
 
-## Real-World Analogy
-
-Think of Object Factories and SubFactories like a **construction toolkit**:
-
-* `ObjectFactory` = general-purpose builder (creates a building)
-* `SubFactory` = specialized craftsmen (e.g., roof specialist, window installer)
-* Combined, they ensure **all parts of a complex structure are created correctly** and registered in the world automatically
-
----
-
 ## How to Use in Mod Development
 
 1. **Inject the factory** into your mod:
