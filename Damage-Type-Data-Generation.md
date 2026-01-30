@@ -1,4 +1,4 @@
-# GenerateDamageType
+# Damage Type Data Generation
 
 The `@GenerateDamageType` annotation enables automated damage type data generation during the `gradle runData` phase. This annotation eliminates the need for manual damage type registration by allowing developers to configure damage type properties directly on `ResourceKey<DamageType>` fields.
 
