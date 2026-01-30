@@ -5,41 +5,44 @@
 - 📦 [Installation](Installation)
 - ⚡ [Quick Start](Quick%20Start)
 - ❓ [What is TemporalEngine](What%20is%20TemporalEngine)
-- 📚 [What is ModContext](What%20is%20ModContext)
+- ❓ [What is ModContext](What%20is%20ModContext)
 
 </details>
 
 <details>
 <summary>🧩 Core Concepts</summary>
 
-- 🏗️ [Object Factories and SubFactories](Object%20Factories%20and%20SubFactories)
-- 🏗️ [Useful Utilities](Utilities)
+- 🧩 [Object Factories and SubFactories](Object%20Factories%20and%20SubFactories)
+- 🧩 [Useful Utilities](Utilities)
 
 </details>
 
 
 <details>
-<summary>🛠 Data Generation</summary>
+<summary>⚙️ Data Generation</summary>
 
 - ⚙️ [Advancement](Advancement-Data-Generation)
 - ⚙️ [Damage Type](Damage-Type-Data-Generation)
+- ⚙️ [Chest Loot Modifier](Chest-Loot-Modifier-Data-Generation)
+- ⚙️ [Recipe](Recipe-Data-Generation)
+- ⚙️ [Sound](Sound-Data-Generation)
 
 </details>
 
 <details>
 <summary>🛠 Engine Layers</summary>
 
-- ⚙️ [Initialization Layer](Initialization%20Layer)
+- 🛠 [Initialization Layer](Initialization%20Layer)
 - 🛠 [Registry Layer](Registry%20Layer)
-- 📊 [Metadata Layer](Metadata%20Layer)
+- 🛠 [Metadata Layer](Metadata%20Layer)
 - 🛠 [Config Layer](Config%20Layer)
-- 🎯 [Event Layer](Event%20Layer)
-- 🧹 [Finalization Layer](Finalization%20Layer)
+- 🛠 [Event Layer](Event%20Layer)
+- 🛠 [Finalization Layer](Finalization%20Layer)
 
 </details>
 
 <details>
-<summary>📂 Resources</summary>
+<summary>🧪 Resources</summary>
 
 - 🧪 [Examples](Examples)
 
