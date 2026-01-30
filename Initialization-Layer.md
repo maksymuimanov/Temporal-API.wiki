@@ -216,19 +216,6 @@ Calling `.and()`:
 
 ---
 
-## Real-World Analogy
-
-Think of the Initialization Layer as **booting an operating system**:
-
-* `NeoMod` as system identity
-* class scanners as hardware detection
-* `InjectionPool` as kernel service registry
-* initializers as device drivers and system services
-
-If this phase fails, the system cannot continue booting.
-
----
-
 ## When Should You Customize the Initialization Layer?
 
 Customization is useful when:
