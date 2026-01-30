@@ -63,67 +63,21 @@ Stream<Block> allBlocks = RegistryUtils.getObjectsByCondition(
 
 // Get object IDs
 String blockId = RegistryUtils.getObjectId(BuiltInRegistries.BLOCK, stoneBlock);
-String prefixedId = RegistryUtils.getObjectId(BuiltInRegistries.ITEM, diamondItem, "items");
 ```
 
 ### Tag Management
 
 ```java
 // Create tag keys
-TagKey<Block> blockTag = TagUtils.createBlock("my_mod:custom_blocks");
-TagKey<Item> itemTag = TagUtils.createItem("my_mod:custom_items");
-TagKey<Biome> biomeTag = TagUtils.createBiome("my_mod:spawn_biomes");
+TagKey<Block> blockTag = TagUtils.createBlock("custom_blocks");
+TagKey<Item> itemTag = TagUtils.createItem("custom_items");
+TagKey<Biome> biomeTag = TagUtils.createBiome("spawn_biomes");
 
 // Generic tag creation
-TagKey<EntityType<?>> entityTag = TagUtils.createTag(Registries.ENTITY_TYPE, "my_mod:entities");
+TagKey<EntityType<?>> entityTag = TagUtils.createTag(Registries.ENTITY_TYPE, "entities");
 
-// Organize tags in collections
-Map<String, TagKey<Block>> tagMap = new HashMap<>();
-TagUtils.putTag(blockTag, tagMap);
 ```
 
-### Reflection Operations
-
-```java
-// Create instances
-MyClass instance = ReflectionUtils.createObject(MyClass.class);
-
-// Access fields
-String fieldValue = ReflectionUtils.getFieldValue(MyClass.class, "fieldName", instance);
-Field field = MyClass.class.getDeclaredField("fieldName");
-Object value = ReflectionUtils.getFieldValue(field, instance);
-
-// Invoke methods
-String result = ReflectionUtils.invokeMethod(MyClass.class, "methodName", instance);
-Method method = MyClass.class.getDeclaredMethod("methodName");
-Object methodResult = ReflectionUtils.invokeMethod(method, instance);
-
-// Check for factory presence
-boolean hasFactory = ReflectionUtils.isFactoryPresent(MyClass.class);
-```
-
-### Map Operations
-
-```java
-// Multi-value maps
-Map<String, Set<String>> setMap = new HashMap<>();
-MapUtils.putToSetMap(setMap, "key", "value1");
-MapUtils.putToSetMap(setMap, "key", "value2");
-
-Map<String, List<String>> listMap = new HashMap<>();
-MapUtils.putToListMap(listMap, "key", "value1");
-
-// Transform maps
-Map<String, Integer> transformed = MapUtils.createMap(
-    originalMap,
-    value -> value.length()
-);
-
-Map<Integer, String> keyTransformed = MapUtils.createMap(
-    originalMap,
-    key -> key.hashCode(),
-    value -> value.toUpperCase()
-);
 ```
 
 ### World Generation
@@ -162,7 +116,6 @@ WorldGenerationUtils.registerFeature(
 - **Resource location parsing** - Always use ResourceUtils instead of manual string splitting
 - **Registry access** - Prefer RegistryUtils for type-safe registry operations
 - **Tag creation** - Use TagUtils for consistent tag key creation
-- **Reflection operations** - Use ReflectionUtils for safe exception handling
 - **World generation setup** - Use WorldGenerationUtils for standard placement patterns
 
 The utilities are designed to reduce boilerplate and provide consistency, but should not replace standard Java operations when they are more appropriate for the specific use case.
