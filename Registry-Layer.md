@@ -47,19 +47,6 @@ This avoids:
 
 ---
 
-## Mental Model (Real-World Analogy)
-
-Think of the Registry Layer as a **customs office**:
-
-* Initialization Layer → prepares passports (objects, metadata)
-* Registry Layer → officially registers them into the country (Minecraft registries)
-* EventBus → the border checkpoint
-* Factories → officers that know *how* to register specific things
-
-Nothing enters Minecraft’s world without passing this layer.
-
----
-
 ## RegistryLayer
 
 ### Responsibility
