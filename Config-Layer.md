@@ -220,12 +220,6 @@ This fully replaces the default behavior.
 
 ---
 
-## Mental Model (Real World)
-
-Think of the Config Layer as everything related to NeoForge's Config for MC players.
-
----
-
 ## Summary
 The Config Layer:
 * Registers configuration UI
