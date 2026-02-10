@@ -26,6 +26,7 @@
 - ⚙️ [Chest Loot Modifier](Chest-Loot-Modifier-Data-Generation)
 - ⚙️ [Recipe](Recipe-Data-Generation)
 - ⚙️ [Sound](Sound-Data-Generation)
+- ⚙️ [Sound](Jukebox-Song-Data-Generation)
 
 </details>
 
