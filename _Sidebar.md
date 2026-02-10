@@ -27,6 +27,7 @@
 - ⚙️ [Recipe](Recipe-Data-Generation)
 - ⚙️ [Sound](Sound-Data-Generation)
 - ⚙️ [Jukebox Song](Jukebox-Song-Data-Generation)
+- ⚙️ [Enchantment](Enchantment-Data-Generation)
 
 </details>
 
