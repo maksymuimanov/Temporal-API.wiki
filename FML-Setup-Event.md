@@ -72,8 +72,3 @@ Use FML Setup annotations when:
 - Defining custom wood types that need client-side registration
 - You want to avoid manual event handler registration for common setup tasks
 - You need to ensure proper timing of client-side initialization
-
-Do not use these annotations for:
-- Items that don't require special client-side setup
-- Server-side only functionality
-- Registration that should happen during the common setup instead of the client setup
