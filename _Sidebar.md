@@ -30,6 +30,13 @@
 - ⚙️ [Enchantment](Enchantment-Data-Generation)
 - ⚙️ [Trim Material](Trim-Material-Data-Generation)
 - ⚙️ [Trim Pattern](Trim-Pattern-Data-Generation)
+- ⚙️ [Banner Pattern](Banner-Pattern-Data-Generation)
+- ⚙️ [Painting Variant](Painting-Variant-Data-Generation)
+- ⚙️ [Particle Sprite Set](Particle-Sprite-Set-Data-Generation)
+- ⚙️ [Wolf Variant](Wolf-Variant-Data-Generation)
+- ⚙️ []()
+- ⚙️ []()
+- ⚙️ []()
 - ⚙️ []()
 - ⚙️ []()
 
