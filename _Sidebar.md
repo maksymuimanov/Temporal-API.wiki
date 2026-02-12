@@ -50,10 +50,10 @@
 - 🚨 [Create Entity Attributes](Create-Entity-Attributes-Event)
 - 🚨 [Add BlockEntityType](Add-BlockEntityType-Event)
 - 🚨 [Add to Creative Mode Tab](Add-to-CreativeModeTab-Event)
-- 🚨 []()
-- 🚨 []()
-- 🚨 []()
-- 🚨 []()
+- 🚨 [FML Setup](FML-Setup-Event)
+- 🚨 [Register Layer Definition](Register-Layer-Definition-Event)
+- 🚨 [Register Particle Provider](Register-ParticleProvider-Event)
+- 🚨 [Register Entity Renderer](Register-Entity-Renderer-Event)
 
 </details>
 
