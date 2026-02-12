@@ -14,6 +14,7 @@
 
 - 🧩 [Object Factories and SubFactories](Object%20Factories%20and%20SubFactories)
 - 🧩 [Injection Annotations](Injection-Annotations)
+- 🧩 [Compatibility Dependency Process Builders](Compatibility-Dependency-Process-Builders)
 - 🧩 [Temporal Collections](Temporal-Collections)
 - 🧩 [Useful Utilities](Utilities)
 
