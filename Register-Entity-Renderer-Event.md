@@ -1,4 +1,4 @@
-# Entity Renderer Registration Event
+# Register Entity Renderer Event
 
 The renderer registration annotations provide a declarative way to register entity and block entity renderers for Minecraft. These annotations automatically handle the registration of renderer classes with Minecraft's rendering system during the renderer registration phase, eliminating the need for manual event handler registration.
 
