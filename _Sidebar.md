@@ -47,6 +47,10 @@
 <details>
 <summary>🚨 Events</summary>
 
+- 🚨 [Create Entity Attributes](Create-Entity-Attributes-Event)
+- 🚨 []()
+- 🚨 []()
+- 🚨 []()
 - 🚨 []()
 - 🚨 []()
 - 🚨 []()
