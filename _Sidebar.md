@@ -30,6 +30,8 @@
 - ⚙️ [Enchantment](Enchantment-Data-Generation)
 - ⚙️ [Trim Material](Trim-Material-Data-Generation)
 - ⚙️ [Trim Pattern](Trim-Pattern-Data-Generation)
+- ⚙️ []()
+- ⚙️ []()
 
 </details>
 
