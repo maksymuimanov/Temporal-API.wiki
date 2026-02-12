@@ -39,9 +39,8 @@
 - ⚙️ [Block Loot Table](Block-Loot-Table-Data-Generation)
 - ⚙️ [Tag](Tag-Data-Generation)
 - ⚙️ [Language Translation](Language-Translation-Data-Generation)
+- ⚙️ [World Feature](World-Feature-Data-Generation)
 - ⚙️ [Custom Properties](Custom-Properties-Data-Generation)
-- ⚙️ []()
-- ⚙️ []()
 
 </details>
 
