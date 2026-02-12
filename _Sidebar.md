@@ -48,8 +48,8 @@
 <summary>🚨 Events</summary>
 
 - 🚨 [Create Entity Attributes](Create-Entity-Attributes-Event)
-- 🚨 []()
-- 🚨 []()
+- 🚨 [Add BlockEntityType](Add-BlockEntityType-Event)
+- 🚨 [Add to Creative Mode Tab](Add-to-CreativeModeTab-Event)
 - 🚨 []()
 - 🚨 []()
 - 🚨 []()
