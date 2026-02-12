@@ -111,9 +111,3 @@ Use `@RegisterParticleProvider` when:
 - You need to ensure proper timing of particle provider registration
 - You want to follow a declarative approach to particle system setup
 - Your particle provider requires a SpriteSet constructor parameter
-
-Do not use this annotation for:
-- Particles that don't require custom providers
-- Server-side only particle functionality
-- Registration that should happen during different lifecycle phases
-- Particle providers that don't follow the standard constructor pattern
