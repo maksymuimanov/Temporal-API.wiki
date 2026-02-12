@@ -105,9 +105,3 @@ Use `@RegisterLayerDefinition` when:
 - You want to eliminate manual event handler registration for entity models
 - You need to ensure proper timing of layer definition registration
 - You want to follow a declarative approach to entity model setup
-
-Do not use this annotation for:
-- Non-entity models or block models (use other appropriate annotations)
-- Models that don't require layer definition registration
-- Server-side only functionality
-- Registration that should happen during different lifecycle phases
