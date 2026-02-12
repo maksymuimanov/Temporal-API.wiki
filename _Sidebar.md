@@ -38,8 +38,8 @@
 - ⚙️ [Block Model](Block-Model-Data-Generation)
 - ⚙️ [Block Loot Table](Block-Loot-Table-Data-Generation)
 - ⚙️ [Tag](Tag-Data-Generation)
-- ⚙️ []()
-- ⚙️ []()
+- ⚙️ [Language Translation](Language-Translation-Data-Generation)
+- ⚙️ [Custom Properties](Custom-Properties-Data-Generation)
 - ⚙️ []()
 - ⚙️ []()
 
